@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ویب سایت شخصی</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+    <nav id="desktop-nav">
+      <div class="logo"> محیب الرحمن رحمانی</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">درباره من</a></li>
+          <li><a href="#experience">تجربه کاری من</a></li>
+          <li><a href="#projects">پروژه های من</a></li>
+          <li><a href="#contact">تماس بامن</a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav id="hamburger-nav">
+      <div class="logo">محیب الرحمن رحمانی</div>
+      <div class="hamburger-menu">
+          <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+       </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">درباره من</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">تجربه کاری من</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">تماس بامن</a></li>
+        </div>
+      </div>
+     </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="muhib.png.JPG" alt="muhib rahmani profile picture"  style="border-radius: 50%;"/>
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">سلام من</p>
+        <h1 class="title"> محیب الرحمن رحمانی</h1>
+        <p class="section__text__p2">ویب دیزاینر</p>
+        <div class="btn-container">
+          <button
+            class="btn btn-color-2"
+            onclick="window.open('resomi.pdf')"
+          >
+            دانلود Cv 
+          </button>
+          <button class="btn btn-color-1" onclick="location.href='#contact'">
+            اطلاعات تماس
+          </button>
+        </div>
+        <div id="socials-container">
+          <img
+            src="linkedin.png"
+            alt="My LinkedIn profile"
+            class="icon"
+            onclick="location.href='https://linkedin.com/'"
+          />
+          <img
+            src="github.png"
+            alt="My Github profile"
+            class="icon"
+            onclick="location.href='https://github.com/'"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1">بیشر بدانید</p>
+      <h1 class="title">درباره من</h1>
+      <div class="section-container">
+        <div class="section__pic-container">
+          <img
+            src="rahmani.png.JPG"
+            alt="Profile picture"
+            class="about-pic"
+          />
+        </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="exp.ico"
+                alt="Experience icon"
+                class="icon"
+              />
+              <h3><B>تجربه کاری‌</B></h3>
+            <p>3+سال <br>تجربه دربخش های مختلف کمپیوتر</p>
+            </div>
+            <div class="details-container">
+              <img
+                src="Student Male.ico"
+                alt="Education icon"
+                class="icon"
+              />
+              <h3>تحصیلات</h3>
+              <p> محصل بر حال صنف<br> چهارم کمپیوتر ساینس پوهنتون بغلان</p>
+            </div>
+          </div>
+          <div class="text-container">
+            <p>سلام من محیب الرحمن رحمانی فرزند جلداش متولد سال ۱۳۸۱ ه.ش هستم سکونت اصلی بنده ولسولی برکه ولایت بغلان میباشد 
+               در سال ۱۳۹۹ ه.ش از مکتب لیسه مرکزی برکه فارغ شده ام بعد از پروسه امتحان کانکور نظربه انتخاب های خویش بنده در پوهنتون بغلان پوهنحی تعلیم وتربیه
+              دیپارتمنت کمپیونر ساینس راه پیدا کردم که اکنون محصل بر حال صنف چهارم کمپیوتر ساینس میباشم
+            </p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="arrow.ico"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='#experience'"
+      />
+    </section>
+    <section id="experience">
+      <p class="section__text__p1">بیشتر بدانید در مورد</p>
+      <h1 class="title">تجربه کاری من</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="experience-sub-title">ویب دایزاین</h2>
+            <div class="artical-container">
+              <article>
+                <img src="Tick Box.ico" alt="Experience icon checkbox"
+                class="icon"
+                />
+                <div>
+                  <h3>اچ تی ام ال</h3>
+                  <p>عالی</p>
+                </div>
+              </article>
+              <article>
+                <img src="Tick Box.ico" alt="Experience icon checkbox"
+                class="icon"
+                />
+                <div>
+                  <h3>سی اس اس</h3>
+                  <p>اوسط</p>
+                </div>
+              </article>
+              <article>
+                <img src="Tick Box.ico" alt="Experience icon checkbox"
+                class="icon"
+                />
+                <div>
+                  <h3>جاوا اسکرپت</h3>
+                  <p>ابتدایی</p>
+                </div>
+              </article>
+              <article>
+                <img src="Tick Box.ico" alt="Experience icon checkbox"
+                class="icon"
+                />
+                <div>
+                  <h3>سیستم دیتابیس</h3>
+                  <p>اوسط</p>
+                </div>
+              </article>
+          </div>
+        </div>
+          <div class="details-container">
+            <h2 class="experience-sub-title">ICDL</h2>
+            <div class="artical-container">
+              <article>
+                <img src="Tick Box.ico" alt="Experience icon checkbox"
+                class="icon"
+                />
+                <div>
+                  <h3>سیستم عامل</h3>
+                  <p>اساسی</p>
+                </div>
+              </article>
+              <article>
+                <img src="Tick Box.ico" alt="Experience icon checkbox"
+                class="icon"
+                />
+                <div>
+                  <h3>وردWord </h3>
+                  <p>اساسی</p>
+                </div>
+              </article>
+              <article>
+                <img src="Tick Box.ico" alt="Experience icon checkbox"
+                class="icon"
+                />
+                <div>
+                  <h3>پاور پاینت</h3>
+                  <p>اساسی</p>
+                </div>
+              </article>
+              <article>
+                <img src="Tick Box.ico" alt="Experience icon checkbox"
+                class="icon"
+                />
+                <div>
+                  <h3>اکسل</h3>
+                  <p>حد اوسط</p>
+                </div>
+              </article>
+          </div>
+        </div>
+      </div>
+     </div>
+     <img src="arrow.ico" alt="Arrow icon" class="icon arrow"
+     onclick="location.href='#projects'">  
+  </section>
+    <section id="projects">
+      <p class="section__text__p1">بیشتر بدانیددرمورد</p>
+      <h1 class="title">پروژه من</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="project-1.png"
+                alt="Project 1"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">پروژه اول</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                گیت اپ
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                نمایش زنده
+              </button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="project-2.png"
+                alt="Project 2"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">پروژه دوم</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                گیت اپ
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                نمایش زنده
+              </button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="project-3.png"
+                alt="Project 3"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">پروژه سوم</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                گیت اپ
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                نمایش زنده
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="arrow.ico"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='#contact'"
+      />
+    </section>
+    <section id="contact">
+      <p class="section__text__p1">به تماس شوید</p>
+      <h1 class="title">تماس با من</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="mail.png"
+            alt="Email icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="mailto:muhib.rahmani1399@gmail.com">muhib.rahmani1399@gmail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="linkedin.png"
+            alt="LinkedIn icon"
+            class="icon contact-icon"
+          />
+          <p><a href="https://www.linkedin.com">LinkedIn</a></p>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+            <li><a href="#profile">خانه</a></li>
+            <li><a href="#about">درباره من</a></li>
+            <li><a href="#experience">تجربه کاری من</a></li>
+            <li><a href="#projects">پروژه های من</a></li>
+            
+          </ul>
+        </div>
+      </nav>
+      <p> .تمامی حقوق ویب سایت متعلق به محیب الرحمن رحمانی میباشد &#169; 2025</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
